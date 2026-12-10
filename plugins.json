@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-10T18:38:19Z",
+  "keyId": "ed25519:ed1a7d933783a4ed",
+  "plugins": [
+    {
+      "id": "dotabyss",
+      "name": "像素深渊",
+      "status": "released",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.7.21",
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.0.zip",
+      "sha256": "cb0bb38172b9abf19ef23e1d32d50366cde33f74ee54afa048923e8d793b622f",
+      "size": 52312566,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.0.zip",
+          "sha256": "cb0bb38172b9abf19ef23e1d32d50366cde33f74ee54afa048923e8d793b622f",
+          "size": 52312566
+        }
+      ]
+    },
+    {
+      "id": "tskx",
+      "name": "闪耀星骑士",
+      "status": "released",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.7.21",
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.0.zip",
+      "sha256": "89763676a5713886d1c7e18c57ae49383944c9c2bad1c3db15b501bafb4fb67b",
+      "size": 17571588,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.0.zip",
+          "sha256": "89763676a5713886d1c7e18c57ae49383944c9c2bad1c3db15b501bafb4fb67b",
+          "size": 17571588
+        }
+      ]
+    }
+  ]
+}
