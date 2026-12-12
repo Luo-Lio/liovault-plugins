@@ -1,8 +1,31 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T18:26:09Z",
+  "generatedAt": "2026-12-12T06:04:30Z",
   "keyId": "ed25519:ed1a7d933783a4ed",
   "plugins": [
+    {
+      "id": "aoharu",
+      "name": "青春女友",
+      "status": "paused",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "minAppVersion": "0.7.21",
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/aoharu-1.0.1.zip",
+      "sha256": "da391ec77a670573ba9e116d4ca7f0cad34998d3439a66dc55f9333dea5fe571",
+      "size": 1125847,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/aoharu-1.0.1.zip",
+          "sha256": "da391ec77a670573ba9e116d4ca7f0cad34998d3439a66dc55f9333dea5fe571",
+          "size": 1125847
+        }
+      ],
+      "statusNote": "正式发布前不可下载安装。",
+      "statusText": "待发布"
+    },
     {
       "id": "dotabyss",
       "name": "像素深渊",

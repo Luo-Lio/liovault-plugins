@@ -1,8 +1,13 @@
 {
-  "tskx": {
-    "status": "released"
+  "aoharu": {
+    "status": "paused",
+    "text": "待发布",
+    "note": "正式发布前不可下载安装。"
   },
   "dotabyss": {
+    "status": "released"
+  },
+  "tskx": {
     "status": "released"
   }
 }

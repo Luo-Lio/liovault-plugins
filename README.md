@@ -10,10 +10,11 @@ https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/plugins.js
 
 | 插件 | 名称 | 版本 | 状态 |
 | --- | --- | --- | --- |
-| `tskx` | 闪耀星骑士 | 1.0.0 | 已发布 |
-| `dotabyss` | 像素深渊 | 1.0.0 | 已发布 |
+| `tskx` | 闪耀星骑士 | 1.0.1 | 已发布 |
+| `dotabyss` | 像素深渊 | 1.0.1 | 已发布 |
+| `aoharu` | 青春女友 | 1.0.1 | 待发布 |
 
-Aoharu 本轮不发布，源码仓保留，暂不进入在线清单。
+Aoharu 已进入在线清单，状态为不可下载并显示「待发布」，正式发布前不可下载安装。
 
 ## 安装
 
