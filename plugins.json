@@ -1,19 +1,27 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T06:04:30Z",
+  "generatedAt": "2026-12-13T17:11:08Z",
   "keyId": "ed25519:ed1a7d933783a4ed",
   "plugins": [
     {
       "id": "aoharu",
       "name": "青春女友",
       "status": "paused",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "apiVersion": 1,
       "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/aoharu-1.0.1.zip",
-      "sha256": "da391ec77a670573ba9e116d4ca7f0cad34998d3439a66dc55f9333dea5fe571",
-      "size": 1125847,
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/aoharu-1.0.2.zip",
+      "sha256": "52cb713a9a089dbd52f38947ee6cc6271abb3ebb7b705a96e51b2edc49b4abb0",
+      "size": 1137282,
       "versions": [
+        {
+          "version": "1.0.2",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/aoharu-1.0.2.zip",
+          "sha256": "52cb713a9a089dbd52f38947ee6cc6271abb3ebb7b705a96e51b2edc49b4abb0",
+          "size": 1137282
+        },
         {
           "version": "1.0.1",
           "apiVersion": 1,
@@ -30,13 +38,21 @@
       "id": "dotabyss",
       "name": "像素深渊",
       "status": "released",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "apiVersion": 1,
       "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.1.zip",
-      "sha256": "e325ad07c26ae0a589b1a50d5ec4dff6e85625c271b172d94200f2559dcff76b",
-      "size": 52325464,
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.3.zip",
+      "sha256": "1d35030a35250c595d2df451c15406e2de2022b1eaa36154df5993e36009bc6b",
+      "size": 52339594,
       "versions": [
+        {
+          "version": "1.0.3",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.3.zip",
+          "sha256": "1d35030a35250c595d2df451c15406e2de2022b1eaa36154df5993e36009bc6b",
+          "size": 52339594
+        },
         {
           "version": "1.0.1",
           "apiVersion": 1,
@@ -59,13 +75,21 @@
       "id": "tskx",
       "name": "闪耀星骑士",
       "status": "released",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "apiVersion": 1,
       "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.1.zip",
-      "sha256": "26e2fcef681961c85efd8625b58b2b46c52eaffdfbcc014a6f6206b27b48924f",
-      "size": 17572056,
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.3.zip",
+      "sha256": "8b3a5ee5eea8f23c452095191c00ce4cb0a8963b683f24f36498d6f086dcf1d6",
+      "size": 17587753,
       "versions": [
+        {
+          "version": "1.0.3",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.3.zip",
+          "sha256": "8b3a5ee5eea8f23c452095191c00ce4cb0a8963b683f24f36498d6f086dcf1d6",
+          "size": 17587753
+        },
         {
           "version": "1.0.1",
           "apiVersion": 1,
