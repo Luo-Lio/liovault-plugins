@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T17:11:08Z",
+  "generatedAt": "2026-12-15T02:26:52Z",
   "keyId": "ed25519:ed1a7d933783a4ed",
   "plugins": [
     {
@@ -38,13 +38,21 @@
       "id": "dotabyss",
       "name": "像素深渊",
       "status": "released",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "apiVersion": 1,
       "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.3.zip",
-      "sha256": "1d35030a35250c595d2df451c15406e2de2022b1eaa36154df5993e36009bc6b",
-      "size": 52339594,
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.4.zip",
+      "sha256": "7ac0f62bd43b039ca86b46c8ec9ab70807c45a43140de03648e55684dd828740",
+      "size": 52346076,
       "versions": [
+        {
+          "version": "1.0.4",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.4.zip",
+          "sha256": "7ac0f62bd43b039ca86b46c8ec9ab70807c45a43140de03648e55684dd828740",
+          "size": 52346076
+        },
         {
           "version": "1.0.3",
           "apiVersion": 1,
@@ -75,13 +83,21 @@
       "id": "tskx",
       "name": "闪耀星骑士",
       "status": "released",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "apiVersion": 1,
       "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.3.zip",
-      "sha256": "8b3a5ee5eea8f23c452095191c00ce4cb0a8963b683f24f36498d6f086dcf1d6",
-      "size": 17587753,
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.4.zip",
+      "sha256": "077de50fa8ba3c4f74e42f0fa433dd6f462cd66ecdd04951248f774d8a59303d",
+      "size": 17600641,
       "versions": [
+        {
+          "version": "1.0.4",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.21",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/tskx-1.0.4.zip",
+          "sha256": "077de50fa8ba3c4f74e42f0fa433dd6f462cd66ecdd04951248f774d8a59303d",
+          "size": 17600641
+        },
         {
           "version": "1.0.3",
           "apiVersion": 1,
