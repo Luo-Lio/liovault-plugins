@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T02:26:52Z",
+  "generatedAt": "2026-12-15T06:28:29Z",
   "keyId": "ed25519:ed1a7d933783a4ed",
   "plugins": [
     {
@@ -38,13 +38,21 @@
       "id": "dotabyss",
       "name": "像素深渊",
       "status": "released",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "apiVersion": 1,
-      "minAppVersion": "0.7.21",
-      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.4.zip",
-      "sha256": "7ac0f62bd43b039ca86b46c8ec9ab70807c45a43140de03648e55684dd828740",
-      "size": 52346076,
+      "minAppVersion": "0.7.24",
+      "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.5.zip",
+      "sha256": "9b244768d2d4498c7b55f2e3ed7fc0d988d3edf4d76bc6f4bf97ae8117efd7e8",
+      "size": 47465962,
       "versions": [
+        {
+          "version": "1.0.5",
+          "apiVersion": 1,
+          "minAppVersion": "0.7.24",
+          "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.5.zip",
+          "sha256": "9b244768d2d4498c7b55f2e3ed7fc0d988d3edf4d76bc6f4bf97ae8117efd7e8",
+          "size": 47465962
+        },
         {
           "version": "1.0.4",
           "apiVersion": 1,
