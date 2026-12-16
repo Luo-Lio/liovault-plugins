@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T02:29:26Z",
+  "generatedAt": "2026-12-16T03:24:34Z",
   "keyId": "ed25519:ed1a7d933783a4ed",
   "plugins": [
     {
@@ -42,16 +42,16 @@
       "apiVersion": 1,
       "minAppVersion": "0.7.24",
       "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.6.zip",
-      "sha256": "588e6611e4d83f5048c22087e0f25fc175aefac8b1bb4dc94ce7681ed46d73a0",
-      "size": 43642069,
+      "sha256": "bdb5e0bc7ab34def7d7e20f710cc3a2dea48f7abd25543f35c392512189abadf",
+      "size": 43870098,
       "versions": [
         {
           "version": "1.0.6",
           "apiVersion": 1,
           "minAppVersion": "0.7.24",
           "url": "https://github.com/Luo-Lio/liovault-plugins/releases/download/plugins/dotabyss-1.0.6.zip",
-          "sha256": "588e6611e4d83f5048c22087e0f25fc175aefac8b1bb4dc94ce7681ed46d73a0",
-          "size": 43642069
+          "sha256": "bdb5e0bc7ab34def7d7e20f710cc3a2dea48f7abd25543f35c392512189abadf",
+          "size": 43870098
         },
         {
           "version": "1.0.5",
